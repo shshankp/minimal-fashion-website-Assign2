@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  
+  height: 100%;
+  width: 100%;
+  font-family: "Inter", sans-serif;
+}
+nav {
+    background:#ffffff;
+  height:80px;
+  padding:0 40px;
+  border-radius:25px 25px 0 0;
+  
+  display: flex;
+  padding: 10px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  text-decoration: none;
+  color: rgb(255, 21, 21);
+}
+.nav-link {
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+    color:#111;
+  font-size:14px;
+  font-weight:500;
+}
+
+.nav-link:hover {
+  color: #f7c500;
+}.left{
+  display:flex;
+  align-items:center;
+  gap:45px;
+}
+
+.right{
+  display:flex;
+  align-items:center;
+  gap:25px;
+}.right .nav-link i{
+  font-size:22px;
+}
+
+
+.line {
+  display: flex;
+  color: red;
+  margin-left: 5%;
+  justify-content: center;
+  align-self: center;
+  background-color: rgb(230, 227, 227);
+  height: 1px;
+  width: 90vw;
+  box: shadow 500px rgb(86, 86, 86);
+}
+.main {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+   background:#ffffff;
+  padding:50px 40px;
+  border-radius:0 0 25px 25px;
+    justify-content:space-between;
+  gap:10px;
+}
+.content {
+  width: 22%;
+}
+.img img{
+  width: 40%;
+
+
+  filter: drop-shadow(0px 20px 65px rgba(0, 0, 0, 0.25));
+
+  object-fit: scale-down;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  position: relative;
+  width: 115%;
+}
+.img{
+  width: 45%;
+  position: relative;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  top: -200px;
+  
+}
+.img::before{
+  content:"";
+  position:absolute;
+  bottom:20px;
+  width:70%;
+  height:50px;
+  background:rgba(0,0,0,0.18);
+  filter:blur(35px);
+  border-radius:50%;
+  z-index:1;
+}
+.custom {
+  width: 30%;
+  
+}
+.card p {
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}.card p:first-child{
+  color:#f26a00;
+  font-weight:600;
+}
+
+.card h1 {
+  font-size: 70px;
+  line-height: 75px;
+  font-weight: 700;
+}
+.II{
+   color:#f26a00;
+}
+
+.card h3 {
+  margin-top: 25px;
+  font-size: 45px;
+  font-weight: 500;
+}
+.card2 {
+  margin-top: 40px;
+}
+.line {
+  width: 100%;
+  height: 1px;
+  background: #d8d8d8;
+  margin: 22px 0;
+}
+.card2 h1 {
+  font-size: 22px;
+
+}
+.card2 p {
+  font-size: 15px;
+  line-height: 28px;
+  margin-bottom: 15px;
+}
+
+.box{
+    width:55px;
+  height:55px;
+  background:#eece90;
+  align-items:center;
+  cursor:pointer;
+  transition:0.3s;
+  font-weight:600;
+
+  display: flex;
+  color: #000000;
+  background: white;
+  margin: 10px;
+  padding: 5px;
+  justify-content: center;
+  border-radius: 20%;
+ 
+}
+.box:hover{
+  background-color:#E65C00;
+  color: white;
+  
+}
+.b{
+  display: flex;
+ align-items:flex-start;
+  justify-content: center;
+}
+.box1{
+   width: 80px;
+  
+  display: flex;
+  color: #000000;
+  background: white;
+  margin: 10px;
+  padding: 5px;
+  justify-content: center;
+  border-radius: 20%;
+  flex-direction: column;
+    align-items: center;
+
+
+}
+.box1 p{
+  margin-top: 8px;
+  font-size: 14px;
+justify-content: center;
+
+}
+.box1 img{
+ width: 70px;
+  height: 70px;
+  object-fit: cover;
+   border-radius: 20%;
+   background: white;
+   padding: 5px;
+}
+.r{
+  display: flex;
+ align-items:flex-start;
+  justify-content: center;
+}
+button{
+    width:100%;
+    padding:18px;
+    border:none;
+    font-size:15px;
+    text-transform:uppercase;
+    margin-top:15px;
+    cursor:pointer;
+    border-radius:12px;
+    font-weight:600;
+}
+.detail{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+}
+
+.detail i{
+  font-size:20px;
+  color:#111;
+}
+
+.wishlist:hover{
+  background:#111;
+  color:white;
+  transition:0.3s;
+}
+
+.bag-btn:hover{
+  background:#d95e00;
+  transition:0.3s;
+}
+.wishlist{
+    width:100%;
+    padding:16px;
+    border:1px solid #d9d9d9;
+    background:white;
+    border-radius:40px;
+    font-size:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    margin-top:20px;
+}
+
+.bag-btn{
+    width:100%;
+    padding:18px;
+    border:none;
+    background:#f26a00;
+    color:white;
+    border-radius:40px;
+    font-size:16px;
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;    
+    margin-top:15px;
+}
